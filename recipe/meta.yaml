@@ -1,13 +1,13 @@
 {% set name = "ixmp" %}
-{% set version = "3.11.1" %}
-{% set hash = "69c1b8676e5b2bdf00f902d1d14e2b55802c1c43b924dc02861e0d5871304759" %}
+{% set version = "3.12.0" %}
+{% set hash = "91467c9362013c30cb1989d778d3621b1f67185ae14c694b542cb5723d4960b9" %}
 
 package:
   name: {{ name }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ hash }}
 
 build:
