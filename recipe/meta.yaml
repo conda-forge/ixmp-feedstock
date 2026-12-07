@@ -34,13 +34,13 @@ requirements:
     - jpype1 >=1.2.1
     - openjdk
     - openpyxl
-    - pandas >=1.2
+    - pandas >=2.3
     - pint
     - PyYAML
     - xarray
     # Optional dependencies from the "ixmp4" set
-    # - ixmp4 >=0.10, <=0.11  # python_min == 3.9 only satisfied by ixmp4 0.4.0
-    # - gamsapi               # Not packaged for conda as of 2025-05-27
+    # - ixmp4 >=0.16.12, <=0.18  # Versions after 0.14 are not on conda-forge
+    # - gamsapi                  # Not packaged for conda as of 2026-12-07
 
 test:
   requires:
